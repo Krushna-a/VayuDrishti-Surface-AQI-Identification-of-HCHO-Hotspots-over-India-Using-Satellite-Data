@@ -11,9 +11,11 @@
 **VayuDrishti** is an integrated environmental intelligence platform that combines satellite remote sensing, machine learning, and geospatial analysis to monitor air quality across India. The system addresses two complementary environmental monitoring challenges:
 
 1. **Surface-level AQI prediction** using multi-source satellite, meteorological, and contextual data
-2. **HCHO hotspot identification** through statistical anomaly detection and atmospheric source attribution
+   <img width="941" height="677" alt="image" src="https://github.com/user-attachments/assets/8d961122-2fcb-4a0b-9148-30c9aa66a891" />
 
-This project was developed at the **Vishwakarma Institute of Technology, Pune** as part of research in applying AI and satellite data for environmental monitoring.
+3. **HCHO hotspot identification** through statistical anomaly detection and atmospheric source attribution
+   <img width="500" height="565" alt="image" src="https://github.com/user-attachments/assets/04c2736f-e6d4-457a-8550-480386491ac2" />
+
 
 ## Key Features
 
@@ -263,20 +265,6 @@ Vishwakarma Institute of Technology, Pune, India
 
 This project is developed for academic research purposes. Please cite our work if you use this code or methodology.
 
-## Citation
-
-If you use this work in your research, please cite:
-
-```bibtex
-@inproceedings{vayudrishti2024,
-  title={Development of Surface Air Quality Index and Identification of Formaldehyde Hotspots over India Using Satellite Data},
-  author={Patil, Ratna and Dahake, Chaitanya and Boinwad, Krushna and Bhandalkar, Swarup and Dakhole, Sarthak and Chendwankar, Harsh},
-  booktitle={IEEE Conference},
-  year={2024},
-  organization={Vishwakarma Institute of Technology}
-}
-```
-
 ## Acknowledgments
 
 - Central Pollution Control Board (CPCB) for ground monitoring data
@@ -290,9 +278,6 @@ If you use this work in your research, please cite:
 
 For questions, suggestions, or collaboration opportunities:
 
-- **Email**: [your-email@vit.edu]
-- **Project Link**: [https://github.com/yourusername/ML-project](https://github.com/yourusername/ML-project)
+- **Email**: [krushna.boinwad24@vit.edu]
 
 ---
-
-**Note**: This is a research prototype. Predictions should be validated against official monitoring sources before use in operational decision-making.
