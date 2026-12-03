@@ -1,0 +1,2 @@
+G:\My Drive\AQI_Project\Meterological Data\Meteorological_2024_2026_Long.parquet, C:\Users\HP\AppData\Local\Google\DriveFS\lost_and_found\114725196788612481997\Meteorological_2024_2026_Long.parquet
+G:\My Drive\AQI_Project\Meterological Data\Meteorological_2024_2026_Long.parquet, C:\Users\HP\AppData\Local\Google\DriveFS\lost_and_found\114725196788612481997\Meteorological_2024_2026_Long (1788502451815).parquet

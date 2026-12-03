@@ -1,0 +1,62 @@
+{
+  "pm25_24h": {
+    "model": "HistGradientBoostingRegressor",
+    "mae": 25.81,
+    "rmse": 50.28,
+    "r2": 0.7129,
+    "persistence_mae": 26.39,
+    "persistence_rmse": 51.34,
+    "persistence_r2": 0.7006
+  },
+  "pm10_24h": {
+    "model": "HistGradientBoostingRegressor",
+    "mae": 45.27,
+    "rmse": 76.91,
+    "r2": 0.7198,
+    "persistence_mae": 47.13,
+    "persistence_rmse": 82.34,
+    "persistence_r2": 0.6788
+  },
+  "category_accuracy": {
+    "model_accuracy": 59.61,
+    "persistence_accuracy": 60.25,
+    "total_test_samples": 37578
+  },
+  "features": [
+    "PM25",
+    "PM10",
+    "hour",
+    "day_of_week",
+    "month",
+    "is_weekend",
+    "sin_hour",
+    "cos_hour",
+    "sin_month",
+    "cos_month",
+    "lag_1h",
+    "lag_2h",
+    "lag_3h",
+    "lag_6h",
+    "lag_12h",
+    "lag_24h",
+    "rolling_mean_3h",
+    "rolling_mean_6h",
+    "rolling_mean_24h",
+    "Temperature",
+    "Relative_Humidity",
+    "Wind_Speed",
+    "Rainfall",
+    "PBL_Height",
+    "ventilation_index",
+    "dew_point_approx",
+    "AOD",
+    "aod_scan_count",
+    "aod_available",
+    "elevation_m",
+    "NDVI",
+    "population_density_2025"
+  ],
+  "training_samples": 75155,
+  "validation_samples": 37578,
+  "test_samples": 37578
+}

@@ -1,0 +1,1142 @@
+<USER_REQUEST>
+# MASTER TASK: Create Complete, Comprehensive and Beginner-Friendly Technical Documentation for VayuDrishti
+
+## Project Title
+
+VayuDrishti (वायु दृष्टि): India-Wide Hourly Air Quality Prediction and HCHO Hotspot Intelligence System
+
+## Objective
+
+I want you to create the final, comprehensive technical documentation of my complete project.
+
+The project has two independent analytical engines:
+
+1. AQI Prediction Engine – India-wide hourly air-quality forecasting and spatial AQI prediction.
+2. HCHO Hotspot Intelligence Engine – Satellite-based formaldehyde anomaly detection, spatial hotspot clustering and potential source analysis.
+
+Both engines are integrated into a common Streamlit dashboard.
+
+I do not want a short project summary. I want detailed, professionally written, technically accurate and easy-to-understand documentation explaining the complete project.
+
+The documentation must explain:
+
+- What we developed.
+- Why we developed it.
+- What data we collected.
+- Where the data came from.
+- How the data was processed.
+- Which algorithms we used.
+- Why we selected those algorithms.
+- How the models were trained.
+- How the models were evaluated.
+- How the AQI prediction system works.
+- How the HCHO hotspot identification system works.
+- How both engines are integrated.
+- What technologies were used.
+- What makes the project useful.
+- What limitations remain.
+- What can be improved in the future.
+
+The documentation must be understandable to a B.Tech student who knows basic Python, data science and machine learning but is not necessarily an expert in atmospheric science or satellite remote sensing.
+
+---
+
+# PART 1: INSPECT THE ENTIRE PROJECT BEFORE WRITING
+
+Before generating documentation, thoroughly inspect the actual project.
+
+Inspect:
+
+1. Entire project folder structure.
+2. `src/`
+3. `src/models/`
+4. `src/features/`
+5. `src/data_collection/`
+6. `src/hcho/`
+7. `dashboard/`
+8. `data/`
+9. `models/`
+10. `experiments/`
+11. `notebooks/`
+12. `tests/`
+13. `reports/`
+
+Inspect all relevant:
+
+- Python source files.
+- Jupyter notebooks.
+- Dataset schemas.
+- Parquet metadata.
+- Model configuration files.
+- Model evaluation JSON files.
+- Existing scientific audit reports.
+- Data collection scripts.
+- Dashboard modules.
+- Test files.
+
+Use existing reports as supporting references, but verify their important claims against actual code, data, model artifacts and execution results.
+
+Existing documentation includes:
+
+- `reports/VayuDrishti_Complete_Project_Report.md`
+- `reports/AQI_Model_Training_and_Evaluation.md`
+- `reports/HCHO_Hotspot_Methodology.md`
+- `reports/System_Architecture_and_Methodology.md`
+- `reports/Dataset_and_Data_Source_Dictionary.md`
+- `reports/Project_Demonstration_Guide.md`
+- `reports/HCHO_Data_Quality_and_Validation_Report.md`
+- `reports/HCHO_Integration_and_AQI_Regression_Test_Report.md`
+
+Do not simply copy these reports.
+
+Improve them, reconcile their terminology and combine their information into a consistent, comprehensive documentation package.
+
+## Critical accuracy rules
+
+- Never invent datasets, features, algorithms or model results.
+- Never invent source URLs, research papers or citations.
+- Never claim that a feature exists if it is not implemented.
+- Never present model-generated data as ground-truth observations.
+- Never present seasonal snapshots as hourly spatial predictions.
+- Never describe HCHO satellite column measurements as direct ground-level measurements.
+- Never describe uncalibrated uncertainty as a validated 95% confidence interval.
+- Never call an internally calculated AQI value an official CPCB observation.
+- Clearly distinguish actual implementation from proposed future improvements.
+
+If an earlier report contains an unsupported claim, investigate it and document the verified result.
+
+Create a discrepancy register if two project files report conflicting values.
+
+---
+
+# PART 2: CREATE THE MAIN PROJECT REPORT
+
+Create:
+
+`reports/VayuDrishti_Final_Complete_Project_Documentation.md`
+
+This must be the primary and most comprehensive project document.
+
+Target a detailed report suitable for academic project evaluation.
+
+Organize it into the following chapters.
+
+## Chapter 1 – Introduction
+
+Explain:
+
+1. What air pollution is.
+2. Major air pollutants.
+3. What AQI means.
+4. Why air-quality prediction is important.
+5. Why hourly forecasting is useful.
+6. Why India needs geographically distributed air-quality analysis.
+7. What formaldehyde (HCHO) is.
+8. Why HCHO is important in atmospheric chemistry.
+9. Why satellite-based monitoring is useful.
+10. Introduction to VayuDrishti.
+
+Explain every scientific concept in simple language.
+
+## Chapter 2 – Problem Statement
+
+Describe the problems that motivated the project.
+
+Include:
+
+- Limited geographical coverage of physical monitoring stations.
+- Difficulty predicting changing air quality.
+- Temporal variation in pollution.
+- Spatial variation in pollution.
+- Limitations of relying on ground stations alone.
+- Need for environmental and meteorological information.
+- Need to identify atmospheric HCHO hotspots.
+- Difficulty identifying potential pollution source regions.
+
+Explain how VayuDrishti addresses these challenges.
+
+## Chapter 3 – Project Objectives and Scope
+
+Separate objectives into:
+
+### AQI Engine
+- Hourly PM2.5 prediction.
+- PM10 prediction.
+- Multi-horizon forecasting.
+- Spatial AQI estimation.
+- Seasonal pollution analysis.
+- Atmospheric what-if simulation.
+- Model evaluation and uncertainty analysis.
+
+### HCHO Engine
+- Satellite HCHO data processing.
+- HCHO concentration mapping.
+- Statistical anomaly detection.
+- DBSCAN hotspot clustering.
+- Fire Radiative Power analysis.
+- Backward trajectory analysis.
+- Potential source-region investigation.
+
+### Integrated Dashboard
+- Interactive visualizations.
+- Geographical maps.
+- Forecasting interface.
+- Hotspot exploration.
+- Model performance monitoring.
+
+Explain the project's scope and boundaries.
+
+## Chapter 4 – Existing Research and Research Gap
+
+Explain the existing approaches to:
+
+- AQI prediction.
+- Statistical forecasting.
+- Machine learning-based pollution prediction.
+- Deep learning approaches.
+- Satellite-based air-quality analysis.
+- HCHO hotspot identification.
+- Geospatial clustering.
+- Atmospheric source attribution.
+
+Use actual research papers from the project literature review.
+
+For each important paper, explain:
+
+1. What the researchers studied.
+2. What method they used.
+3. What results or contributions they reported.
+4. What limitations they identified.
+5. What we learned from that research.
+6. How our project differs.
+
+Use correct IEEE-style citations and references.
+
+Never invent papers or references.
+
+## Chapter 5 – Overall System Architecture
+
+Explain the complete dual-engine architecture.
+
+The architecture must show two independent pipelines.
+
+### AQI Engine
+
+CPCB observations
++ Meteorological data
++ Satellite AOD
++ Geographical features
+
+→ Data collection
+→ Data cleaning
+→ Temporal and spatial alignment
+→ Feature engineering
+→ Model training
+→ Model evaluation
+→ Hourly AQI forecasting
+→ Spatial AQI prediction
+
+### HCHO Engine
+
+Sentinel-5P TROPOMI HCHO
++ Fire Radiative Power
++ Meteorological inputs
+
+→ Satellite quality filtering
+→ Data preparation
+→ Spatial gridding
+→ Z-score anomaly detection
+→ DBSCAN clustering
+→ FRP lag analysis
+→ Backward trajectory analysis
+→ Potential source-region investigation
+
+### Unified Dashboard
+
+Both engines
+→ Streamlit application
+→ Interactive geographical visualization
+→ Analytical results
+→ User interaction.
+
+Create a detailed Mermaid architecture diagram.
+
+Explain each component and how information moves between them.
+
+Clearly explain why AQI and HCHO are independent analytical pipelines.
+
+## Chapter 6 – Dataset Collection and Data Sources
+
+This chapter must be extremely detailed.
+
+Create a master dataset table:
+
+| Dataset | Data Source | Parameters | Spatial Resolution | Temporal Resolution | Coverage | Purpose |
+
+### AQI datasets
+
+Explain the actual project datasets, including:
+
+- CPCB monitoring data.
+- PM2.5.
+- PM10.
+- NO2.
+- SO2.
+- CO.
+- O3.
+- NH3.
+- Satellite AOD.
+- Meteorological data.
+- Temperature.
+- Relative humidity.
+- Wind speed.
+- Rainfall.
+- Planetary Boundary Layer Height.
+- Geographical features.
+- Elevation.
+- Land-use or population-related features, where present.
+- AQI labels.
+
+### HCHO datasets
+
+Explain:
+
+- Sentinel-5P TROPOMI.
+- Tropospheric formaldehyde column.
+- QA values.
+- Fire Radiative Power.
+- Meteorological inputs for trajectory analysis.
+
+For every dataset explain:
+
+1. What the dataset measures.
+2. Where it comes from.
+3. How we collected it.
+4. What its variables mean.
+5. Its units.
+6. Its spatial resolution.
+7. Its temporal resolution.
+8. Its date coverage.
+9. Why it is required.
+10. What limitations it has.
+
+Use actual collection scripts and dataset metadata to establish provenance.
+
+Do not assume that all datasets use the same resolution or temporal coverage.
+
+Include the actual file names, schemas, row counts and storage formats where verified.
+
+## Chapter 7 – Data Preprocessing and Integration
+
+Explain the complete preprocessing process.
+
+Include:
+
+- Data cleaning.
+- Duplicate removal.
+- Missing-value handling.
+- Outlier investigation.
+- Timestamp normalization.
+- Time-zone conversion.
+- Station metadata reconciliation.
+- Spatial coordinate validation.
+- Temporal alignment.
+- Spatial joins.
+- Hourly aggregation.
+- Daily aggregation.
+- Seasonal grouping.
+- Parquet storage.
+
+Explain why each step is necessary.
+
+Include examples of raw data and processed data where actual samples are available.
+
+## Chapter 8 – AQI Feature Engineering
+
+Explain feature engineering in depth.
+
+Organize features into:
+
+1. Pollutant features.
+2. Meteorological features.
+3. Satellite features.
+4. Geographical features.
+5. Temporal features.
+6. Lag features.
+7. Rolling statistical features.
+
+Explain:
+
+- Lag-1 hour.
+- Lag-3 hour.
+- Lag-6 hour.
+- Rolling means.
+- Rolling standard deviations.
+- Hour of day.
+- Day of week.
+- Month or seasonal features.
+- AOD.
+- Temperature.
+- Humidity.
+- Wind.
+- PBL height.
+
+Use actual feature names from the final feature schema.
+
+Explain the environmental reasoning behind these features.
+
+### Data leakage prevention
+
+Explain:
+
+- What data leakage is.
+- Why it causes misleading model performance.
+- How chronological feature alignment was implemented.
+- Why future observations must never be used to predict past values.
+- Why training, validation and testing must be separated chronologically.
+
+Include the actual project's anti-leakage rules.
+
+## Chapter 9 – AQI Calculation Methodology
+
+Explain the CPCB AQI framework.
+
+Include:
+
+- Pollutant concentrations.
+- Pollutant sub-indices.
+- Piecewise linear interpolation.
+- Dominant pollutant.
+- Overall AQI.
+- AQI categories.
+- Health implications.
+
+Explain the distinction between:
+
+1. Official CPCB AQI calculated from the required pollutant measurements.
+2. Project-calculated AQI labels.
+3. The two-pollutant PM2.5/PM10 proxy used where applicable.
+
+Include the actual equations and explain them in simple language.
+
+## Chapter 10 – AQI Machine Learning Algorithms
+
+Explain every algorithm actually used.
+
+Inspect the training code before deciding which algorithms to document.
+
+Potential algorithms include:
+
+- Persistence baseline.
+- Ridge Regression.
+- HistGradientBoosting.
+- Random Forest.
+- XGBoost.
+- CNN-LSTM.
+- Spatial prediction models.
+- Ensemble methods.
+
+For each algorithm explain:
+
+1. What it is.
+2. How it works.
+3. A simple example.
+4. Why it was selected.
+5. Its role in the project.
+6. Advantages.
+7. Limitations.
+
+Explain the difference between traditional machine learning and deep learning.
+
+Include algorithm comparison tables.
+
+## Chapter 11 – Model Training Methodology
+
+Explain the complete AQI model training pipeline.
+
+Include:
+
+- Training dataset preparation.
+- Input features.
+- Target variable.
+- Next-hour prediction.
+- Multi-horizon prediction.
+- Train/validation/test split.
+- Hyperparameter optimization.
+- Model training.
+- Model selection.
+- Model serialization.
+- Inference.
+
+Explain chronological splitting with actual dates.
+
+Explain why time-series data should not be randomly shuffled during evaluation.
+
+Include a training pipeline flowchart.
+
+## Chapter 12 – Model Evaluation and Results
+
+Use actual verified results from the project.
+
+Explain:
+
+- MAE.
+- MSE.
+- RMSE.
+- R².
+- MAPE.
+- SMAPE.
+- Explained variance.
+- Bias.
+- Pearson correlation.
+- AQI category accuracy.
+- Macro F1.
+
+Include:
+
+- Actual model comparison table.
+- Test sample size.
+- Test period.
+- Actual versus predicted visualization.
+- Residual analysis.
+- Error interpretation.
+- Model selection reasoning.
+
+Explain why the best model is not necessarily the model with the highest R² alone.
+
+Discuss the accuracy versus computation-time trade-off.
+
+Do not modify or inflate existing reported results.
+
+## Chapter 13 – Spatial AQI Prediction
+
+Explain:
+
+- What spatial prediction means.
+- Why geographical prediction is necessary.
+- How the 26,001 geographical grid points were created.
+- How grid features were prepared.
+- How spatial predictions were generated.
+- How seasonal prediction surfaces were created.
+- How spatial uncertainty was investigated.
+- How maps were generated.
+
+Clearly distinguish station-based forecasting from spatial grid estimation.
+
+Explain the limitations of extrapolating predictions into locations without ground monitoring stations.
+
+## Chapter 14 – Atmospheric What-If Simulation
+
+Explain:
+
+- Atmospheric stagnation.
+- Wind speed.
+- Relative humidity.
+- Temperature.
+- Planetary Boundary Layer Height.
+- Ventilation Index.
+- AOD.
+
+Explain how the simulator changes environmental inputs and sends them through the existing prediction pipeline.
+
+Include a worked example based on actual simulator functionality.
+
+Explain why simulated values are scenario-based model outputs, not guaranteed future observations.
+
+## Chapter 15 – Uncertainty Quantification
+
+Explain:
+
+- What prediction uncertainty means.
+- Difference between epistemic and aleatoric uncertainty.
+- Monte Carlo Dropout.
+- Spatial ensemble disagreement.
+- Prediction intervals.
+- Coverage.
+- Interval width.
+- Calibration.
+
+Use actual Phase 7 results.
+
+Be scientifically accurate about the previously reported 49.22% coverage of nominal 95% Monte Carlo Dropout intervals.
+
+Do not claim that uncalibrated intervals provide guaranteed 95% coverage.
+
+## Chapter 16 – HCHO Hotspot Intelligence
+
+Explain the complete HCHO methodology using the four pipeline stages.
+
+### Stage 3B.1: HCHO Data Preparation
+
+Explain:
+
+- Sentinel-5P.
+- TROPOMI.
+- Formaldehyde.
+- Tropospheric column observations.
+- QA filtering.
+- Missing observations.
+- Spatial gridding.
+- Seasonal subsets.
+
+Explain the HCHO measurement units.
+
+### Stage 3B.2: Z-Score Anomaly Detection
+
+Include:
+
+Z = (X - μ) / σ
+
+Explain:
+
+- Observed HCHO.
+- Mean.
+- Standard deviation.
+- Z-score.
+- Positive anomalies.
+- Threshold selection.
+- Seasonal baseline.
+
+Provide a simple numerical example.
+
+### Stage 3B.3: DBSCAN Clustering
+
+Explain:
+
+- Density-based clustering.
+- Epsilon.
+- Minimum points.
+- Haversine distance.
+- Noise points.
+- Cluster centroids.
+- Hotspot ranking.
+
+Explain the actual project parameters and results.
+
+### Stage 3B.4: Potential Source Analysis
+
+Explain:
+
+A. FRP–HCHO lag cross-correlation.
+
+B. Time-lag analysis from 0 to 7 days.
+
+C. HYSPLIT or implemented backward trajectory methodology.
+
+D. Potential source-region classification.
+
+Explain the difference between association, transport evidence and proven causal attribution.
+
+Include the actual project results only after verification.
+
+## Chapter 17 – HCHO and AQI: Relationship and Differences
+
+This chapter is particularly important.
+
+Explain:
+
+- What AQI measures.
+- What HCHO measures.
+- Difference between ground-level particulate pollution and atmospheric trace-gas columns.
+- How formaldehyde participates in atmospheric chemistry.
+- Why HCHO can help environmental analysis.
+- Why HCHO must not automatically be treated as a PM2.5 predictor.
+- Why the two engines remain independent in the current project.
+- How the two outputs can be compared geographically without combining their units.
+
+Explain this in simple language.
+
+## Chapter 18 – Dashboard and Application
+
+Document all eight dashboard sections:
+
+1. National AQI Overview.
+2. India-Wide AQI Map.
+3. Multi-Horizon Forecasting.
+4. Monitoring Station Network.
+5. Atmospheric What-If Simulator.
+6. Spatial Uncertainty Explorer.
+7. Model Benchmarks and Explainability.
+8. HCHO Hotspot Intelligence.
+
+For each section include:
+
+- Purpose.
+- Input datasets.
+- Processing performed.
+- Algorithms used.
+- What is displayed.
+- How the user interacts with it.
+- How to interpret the results.
+
+Include actual dashboard screenshots where available.
+
+## Chapter 19 – Software and Technology Stack
+
+Explain every technology used and its purpose.
+
+Potential technologies include:
+
+- Python.
+- Pandas.
+- NumPy.
+- Scikit-learn.
+- HistGradientBoosting.
+- XGBoost.
+- TensorFlow/Keras.
+- Joblib.
+- DuckDB.
+- Parquet.
+- Streamlit.
+- PyDeck.
+- Deck.gl.
+- Plotly.
+- Google Earth Engine.
+- Sentinel-5P.
+- TROPOMI.
+- NASA FIRMS.
+- HYSPLIT.
+
+Only include technologies actually used in the project.
+
+For each explain why it was selected and which module uses it.
+
+## Chapter 20 – Project Innovation and Contributions
+
+Explain the project's actual contributions.
+
+Discuss:
+
+- Integration of ground monitoring and environmental datasets.
+- Hourly forecasting.
+- Multi-horizon prediction.
+- India-wide spatial estimation.
+- Seasonal AQI analysis.
+- Atmospheric what-if simulation.
+- Model comparison.
+- Uncertainty analysis.
+- Satellite HCHO anomaly detection.
+- Spatial hotspot clustering.
+- FRP lag investigation.
+- Potential source-region analysis.
+- Integrated environmental intelligence dashboard.
+
+Distinguish implemented project contributions from claims of globally novel research.
+
+## Chapter 21 – Limitations and Future Scope
+
+Explain limitations honestly:
+
+- Monitoring station density.
+- Historical temporal coverage.
+- Spatial extrapolation.
+- AQI proxy limitations.
+- Satellite retrieval limitations.
+- HCHO cloud and quality filtering.
+- HCHO column versus surface concentration.
+- DBSCAN parameter sensitivity.
+- FRP temporal and spatial limitations.
+- Trajectory uncertainty.
+- Source attribution uncertainty.
+- Uncalibrated model uncertainty.
+- Offline versus live data.
+
+Discuss realistic future improvements.
+
+## Chapter 22 – Conclusion
+
+Summarize:
+
+- The complete system.
+- Both analytical engines.
+- Data collection and processing.
+- Algorithms and model training.
+- Main results.
+- Dashboard.
+- Scientific contributions.
+- Future opportunities.
+
+---
+
+# PART 3: CREATE VISUAL TECHNICAL DOCUMENTATION
+
+In addition to written explanations, create clear visual diagrams.
+
+Create Mermaid diagrams for:
+
+1. Overall system architecture.
+2. AQI data collection pipeline.
+3. AQI preprocessing pipeline.
+4. AQI feature engineering.
+5. Model training pipeline.
+6. Hourly prediction workflow.
+7. Spatial AQI prediction workflow.
+8. HCHO data preparation pipeline.
+9. Z-score anomaly detection.
+10. DBSCAN clustering.
+11. FRP lag analysis.
+12. Backward trajectory analysis.
+13. Complete HCHO pipeline.
+14. Integrated dashboard architecture.
+
+Every diagram must have a written explanation below it.
+
+Use simple labels and avoid unnecessarily complicated diagrams.
+
+Also generate:
+- Dataset relationship diagram.
+- AQI feature engineering diagram.
+- AQI model comparison chart.
+- HCHO anomaly detection example.
+- HCHO hotspot clustering illustration.
+- Complete dual-engine system flowchart.
+
+Use actual project values for charts whenever possible.
+
+---
+
+# PART 4: CREATE ADDITIONAL SUPPORTING DOCUMENTS
+
+Generate these separate documents:
+
+1. `reports/01_Project_Overview_and_Introduction.md`
+
+   A concise but complete introduction to the project, problem statement, objectives, scope and expected outcomes.
+
+2. `reports/02_AQI_Data_Collection_and_Preprocessing.md`
+
+   Detailed CPCB, satellite, meteorological and geographical data collection and processing.
+
+3. `reports/03_AQI_Feature_Engineering_and_Model_Training.md`
+
+   Features, algorithms, training pipeline, chronological splitting and saved models.
+
+4. `reports/04_AQI_Evaluation_and_Results.md`
+
+   Metrics, model comparison, test performance, error analysis and interpretation.
+
+5. `reports/05_Spatial_AQI_and_Environmental_Simulation.md`
+
+   Spatial grid generation, spatial predictions, seasonal patterns and what-if simulator.
+
+6. `reports/06_Uncertainty_and_Model_Explainability.md`
+
+   Monte Carlo Dropout, ensemble disagreement, model interpretation and calibration limitations.
+
+7. `reports/07_HCHO_Data_Collection_and_Preprocessing.md`
+
+   TROPOMI HCHO data, quality filtering, units, gridding and seasonal aggregation.
+
+8. `reports/08_HCHO_Anomaly_and_Hotspot_Identification.md`
+
+   Z-score methodology, DBSCAN, hotspot ranking and validation.
+
+9. `reports/09_HCHO_Source_Analysis.md`
+
+   FRP lag correlation, backward trajectories and potential source analysis.
+
+10. `reports/10_Integrated_System_Architecture.md`
+
+    Complete architecture, flowcharts, data movement and module interactions.
+
+11. `reports/11_Dashboard_User_Manual.md`
+
+    Step-by-step instructions for using all eight dashboard sections.
+
+12. `reports/12_Project_Demonstration_and_Viva_Guide.md`
+
+    Presentation script, demonstration sequence and important viva questions with answers.
+
+13. `reports/13_Dataset_and_Feature_Dictionary.md`
+
+    All datasets, columns, units, feature definitions, sources and coverage.
+
+14. `reports/14_Technology_Stack_and_Installation_Guide.md`
+
+    Software dependencies, environment setup and application execution.
+
+15. `reports/15_Limitations_and_Future_Work.md`
+
+    Technical limitations, scientific limitations and realistic future scope.
+
+All documents must cross-reference the master project documentation.
+
+---
+
+# PART 5: CREATE A BEGINNER-FRIENDLY EXPLANATION SECTION
+
+Create a dedicated document:
+
+`reports/16_Project_Concepts_Explained_Simply.md`
+
+Explain the following concepts as if teaching another B.Tech student.
+
+For each concept include:
+
+- Simple definition.
+- Why it matters.
+- How we used it.
+- A small example.
+- Where it appears in our project.
+
+Concepts:
+
+1. AQI.
+2. PM2.5.
+3. PM10.
+4. AOD.
+5. HCHO.
+6. TROPOMI.
+7. ERA5.
+8. CPCB.
+9. Spatial grid.
+10. Feature engineering.
+11. Lag features.
+12. Rolling averages.
+13. Data leakage.
+14. Ridge Regression.
+15. Random Forest.
+16. HistGradientBoosting.
+17. XGBoost.
+18. CNN-LSTM.
+19. MAE.
+20. RMSE.
+21. R².
+22. Overfitting.
+23. Chronological validation.
+24. Z-score.
+25. DBSCAN.
+26. Haversine distance.
+27. FRP.
+28. HYSPLIT.
+29. Monte Carlo Dropout.
+30. Uncertainty estimation.
+31. Ventilation Index.
+32. Planetary Boundary Layer Height.
+
+This document is especially important for project understanding and viva preparation.
+
+---
+
+# PART 6: CREATE A COMPLETE PROJECT DEMONSTRATION GUIDE
+
+Create:
+
+`reports/17_Final_Project_Presentation_Guide.md`
+
+Include:
+
+## A. Five-minute project explanation
+
+Explain the complete project in simple language.
+
+## B. Ten-minute technical presentation
+
+Include:
+
+- Problem statement.
+- Objectives.
+- Datasets.
+- Methodology.
+- Algorithms.
+- Training.
+- Results.
+- HCHO methodology.
+- Dashboard.
+- Innovation.
+
+## C. Dashboard demonstration sequence
+
+Explain exactly which sections to open and what to demonstrate.
+
+## D. Viva preparation
+
+Prepare at least 40 questions and answers covering:
+
+- AQI.
+- Satellite datasets.
+- Feature engineering.
+- Algorithms.
+- Model training.
+- Evaluation.
+- Spatial prediction.
+- HCHO.
+- DBSCAN.
+- Z-score.
+- FRP.
+- HYSPLIT.
+- System architecture.
+- Project limitations.
+
+Answers should be understandable, accurate and sufficiently technical.
+
+## E. Difficult evaluator questions
+
+Explain how to answer:
+
+- Why did you choose HistGradientBoosting?
+- Why not use only deep learning?
+- How do you prevent data leakage?
+- Why do you use 13 stations for hourly forecasting?
+- How do you estimate AQI across 26,001 grid cells?
+- Are spatial predictions ground-truth measurements?
+- What makes HCHO different from AQI?
+- How can you identify an HCHO hotspot?
+- Does FRP correlation prove a fire source?
+- What is the difference between a hotspot and a source?
+- What is the novelty of your project?
+- What are the most important limitations?
+
+---
+
+# PART 7: REPORT DESIGN AND WRITING STANDARDS
+
+The documents must be:
+
+- Professional.
+- Detailed.
+- Scientifically accurate.
+- Beginner-friendly.
+- Written in natural academic English.
+- Properly structured.
+- Easy to navigate.
+- Suitable for B.Tech academic evaluation.
+
+Use:
+
+- Numbered chapters.
+- Subsections.
+- Tables.
+- Equations.
+- Flowcharts.
+- Examples.
+- Glossaries.
+- Figure captions.
+- References.
+- Cross-references.
+
+Avoid:
+
+- Excessive jargon.
+- Repeated explanations.
+- Generic AI-generated language.
+- Unsupported claims.
+- Long unstructured paragraphs.
+- Copying entire source code into the report.
+
+Explain the WHY and HOW, not just WHAT.
+
+Every important algorithm and technology must be explained in context.
+
+---
+
+# PART 8: SOURCE REFERENCES AND CITATIONS
+
+Use actual sources from:
+
+- Project literature review.
+- CPCB documentation.
+- Sentinel-5P/TROPOMI documentation.
+- NASA FIRMS documentation.
+- ERA5 documentation.
+- Scikit-learn documentation.
+- Relevant research publications.
+- HYSPLIT documentation, if applicable.
+
+Use IEEE-style citations consistently.
+
+Do not fabricate DOI numbers, URLs, authors, titles or publication years.
+
+Maintain a complete bibliography in the master report.
+
+Clearly separate:
+- Project-derived facts.
+- External scientific references.
+- Engineering decisions.
+- Proposed future work.
+
+---
+
+# PART 9: FINAL VERIFICATION
+
+After creating the documentation:
+
+1. Cross-check every reported model metric.
+2. Verify every dataset name and row count.
+3. Verify temporal coverage.
+4. Verify feature counts.
+5. Verify training, validation and testing periods.
+6. Verify algorithm names against training code.
+7. Verify HCHO processing parameters.
+8. Verify DBSCAN parameters.
+9. Verify FRP analysis results.
+10. Verify trajectory methodology.
+11. Check the 36/36 test result against the latest actual test execution.
+12. Verify the eight dashboard sections.
+13. Check that AQI and HCHO are described as independent engines.
+14. Check all mathematical equations.
+15. Check citations and bibliography.
+16. Remove duplicated or contradictory statements.
+17. Ensure all Mermaid diagrams render correctly.
+18. Ensure all report links and filenames are correct.
+
+Create:
+
+`reports/FINAL_DOCUMENTATION_QUALITY_AUDIT.md`
+
+Include:
+- Documents generated.
+- Project components inspected.
+- Verified facts.
+- Remaining discrepancies.
+- Missing evidence.
+- Incomplete implementations.
+- Documentation quality checks.
+
+Do not mark an item verified unless you actually inspected its supporting source.
+
+---
+
+# FINAL EXPECTATION
+
+I want the final documentation to be a complete knowledge base for VayuDrishti.
+
+A new student should be able to read the documentation and understand:
+
+1. What problem we are solving.
+2. Why we selected this problem.
+3. What data we collected and where.
+4. How we processed the data.
+5. How we engineered features.
+6. How we trained the AQI models.
+7. How the predictions are generated.
+8. How we evaluated the models.
+9. How spatial AQI maps are generated.
+10. How the atmospheric simulator works.
+11. How HCHO hotspots are detected.
+12. How potential emission sources are investigated.
+13. How both systems work independently.
+14. How the integrated dashboard works.
+15. What our contributions are.
+16. What limitations remain.
+17. What can be improved next.
+
+The master report must be the central reference document, supported by separate technical documents and a beginner-friendly concept guide.
+
+Do not merely create files and declare completion.
+
+Inspect the real project, verify the facts, write the documentation, check consistency and produce a final documentation audit.
+
+The result should be professional enough to serve as our primary B.Tech project technical documentation and as a reference for future development.
+</USER_REQUEST>
+<ADDITIONAL_METADATA>
+The current local time is: 2026-11-17T00:16:25+05:30.
+
+The user's current state is as follows:
+Active Document: d:\Third Year\ML\Course Project\India_AQI_Prediction\reports\Project_Demonstration_Guide.md (LANGUAGE_UNSPECIFIED)
+Cursor is on line: 1
+Other open documents:
+- d:\Third Year\ML\Course Project\India_AQI_Prediction\dashboard\app.py (LANGUAGE_UNSPECIFIED)
+- d:\Third Year\ML\Course Project\India_AQI_Prediction\reports\notebook_execution_audit.md (LANGUAGE_UNSPECIFIED)
+- d:\Third Year\ML\Course Project\India_AQI_Prediction\src\models\predict.py (LANGUAGE_UNSPECIFIED)
+</ADDITIONAL_METADATA>

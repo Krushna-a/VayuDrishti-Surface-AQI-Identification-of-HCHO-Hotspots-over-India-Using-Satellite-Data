@@ -1,0 +1,38 @@
+{
+  "dataset_name": "Sentinel-5P TROPOMI Tropospheric HCHO Hotspot Intelligence Surface",
+  "product_id": "S5P_OFFL_L2__HCHO___ / COPERNICUS/S5P/OFFL/L3_HCHO",
+  "processor_version": "v2.04.01",
+  "satellite": "Sentinel-5 Precursor (S5P)",
+  "instrument": "TROPOMI (TROPOspheric Monitoring Instrument)",
+  "retrieval_algorithm": "DOAS (Differential Optical Absorption Spectroscopy)",
+  "fitting_window_nm": "328.5 - 359.0 nm",
+  "quality_filter": "qa_value >= 0.5 (cloud fraction < 0.5, SZA < 70 deg)",
+  "grid_resolution_deg": 0.1,
+  "grid_resolution_km": "approx. 11.1 km x 11.1 km",
+  "grid_cells_count": 26001,
+  "temporal_coverage": "2024 - 2026",
+  "seasonal_subsets": [
+    "Winter (DJF)",
+    "Pre-Monsoon (MAM)",
+    "Monsoon (JJAS)",
+    "Post-Monsoon (ON)"
+  ],
+  "variables": {
+    "tropospheric_HCHO_column_number_density": "mol/m2 (SI base unit)",
+    "hcho_umol_m2": "umol/m2 (1e-6 mol/m2)",
+    "hcho_1e15_molec_cm2": "1e15 molec/cm2 (Pmolec/cm2)",
+    "qa_value": "Quality assurance index [0.0 - 1.0]",
+    "z_score": "Standardized seasonal anomaly score relative to spatial baseline",
+    "cluster_id": "DBSCAN cluster identifier (-1 indicates spatial noise)",
+    "FRP_MW": "Fire Radiative Power in Megawatts (MW)",
+    "potential_source_category": "Evidence-based source category classification"
+  },
+  "dbscan_parameters": {
+    "eps_km": 65.0,
+    "min_samples": 6,
+    "metric": "haversine"
+  },
+  "total_anomalies_detected": 4009,
+  "total_clusters_formed": 29,
+  "created_at": "2026-11-16T23:55:00Z"
+}

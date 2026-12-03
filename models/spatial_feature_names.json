@@ -1,0 +1,19 @@
+[
+  "latitude",
+  "longitude",
+  "month",
+  "sin_month",
+  "cos_month",
+  "Temperature",
+  "Relative_Humidity",
+  "Wind_Speed",
+  "Rainfall",
+  "PBL_Height",
+  "ventilation_index",
+  "dew_point_approx",
+  "AOD",
+  "aod_available",
+  "elevation_m",
+  "NDVI",
+  "population_density_2025"
+]

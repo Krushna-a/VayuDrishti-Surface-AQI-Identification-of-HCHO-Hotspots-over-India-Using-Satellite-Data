@@ -1,0 +1,26 @@
+{
+  "created_at": "2026-11-16T15:19:56.261464+00:00",
+  "downloads": {
+    "2024": {
+      "file": "data\\raw\\cpcb\\observations\\year=2024\\cpcb_normalized_2024.parquet",
+      "record_count": 2304312,
+      "raw_count": 450198,
+      "updated_at": "2026-11-16T15:20:39.191211+00:00",
+      "stations_included": 12
+    },
+    "2025": {
+      "file": "data\\raw\\cpcb\\observations\\year=2025\\cpcb_normalized_2025.parquet",
+      "record_count": 2462295,
+      "raw_count": 484331,
+      "updated_at": "2026-11-16T15:21:21.512966+00:00",
+      "stations_included": 13
+    },
+    "2026": {
+      "file": "data\\raw\\cpcb\\observations\\year=2026\\cpcb_normalized_2026.parquet",
+      "record_count": 49196,
+      "raw_count": 9243,
+      "updated_at": "2026-11-16T15:21:25.068593+00:00",
+      "stations_included": 13
+    }
+  }
+}

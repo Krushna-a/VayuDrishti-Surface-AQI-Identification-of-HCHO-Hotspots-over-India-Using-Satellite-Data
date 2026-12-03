@@ -1,0 +1,93 @@
+{
+  "validation_metrics": {
+    "Persistence Baseline": {
+      "MAE": 14.14286030362111,
+      "RMSE": 28.932215819836774,
+      "R2": 0.7466127919051069
+    },
+    "24h Seasonal Naive": {
+      "MAE": 24.75197178470503,
+      "RMSE": 53.86682932726056,
+      "R2": 0.12165704850652015
+    },
+    "Linear Regression": {
+      "MAE": 13.83370074179679,
+      "RMSE": 26.964257572251903,
+      "R2": 0.7799110551769295
+    },
+    "Ridge Regression": {
+      "MAE": 13.835203212315387,
+      "RMSE": 26.964569889929965,
+      "R2": 0.779905956719009
+    },
+    "HistGradientBoosting": {
+      "MAE": 12.872726358951049,
+      "RMSE": 26.30672386950749,
+      "R2": 0.7905140856703222
+    },
+    "XGBoost": {
+      "MAE": 13.417037939721045,
+      "RMSE": 28.808685990545474,
+      "R2": 0.7487719114958623
+    },
+    "PM10 Next-Hour (HGB)": {
+      "MAE": 36.85310453275881,
+      "RMSE": 58.73034691020059,
+      "R2": 0.6972916981041649
+    },
+    "PM2.5 6-Hour Ahead (HGB)": {
+      "MAE": 19.113458818211388,
+      "RMSE": 36.725005858751075,
+      "R2": 0.593257066343915
+    }
+  },
+  "test_metrics": {
+    "Champion Model": "HistGradientBoostingRegressor",
+    "MAE": 13.390212430818568,
+    "RMSE": 26.673136235097108,
+    "R2": 0.9078989009778022,
+    "MAPE": 33.119640664844546
+  },
+  "training_metadata": {
+    "train_samples": 84137,
+    "val_samples": 45649,
+    "test_samples": 47854,
+    "features_used": [
+      "hour",
+      "day_of_week",
+      "month",
+      "is_weekend",
+      "sin_hour",
+      "cos_hour",
+      "sin_month",
+      "cos_month",
+      "lag_1h",
+      "lag_2h",
+      "lag_3h",
+      "lag_6h",
+      "lag_12h",
+      "lag_24h",
+      "rolling_mean_3h",
+      "rolling_mean_6h",
+      "rolling_mean_24h",
+      "Temperature",
+      "Relative_Humidity",
+      "Wind_Speed",
+      "Rainfall",
+      "PBL_Height",
+      "ventilation_index",
+      "dew_point_approx",
+      "AOD",
+      "aod_scan_count",
+      "aod_available",
+      "elevation_m",
+      "NDVI",
+      "population_density_2025",
+      "meteo_available",
+      "environmental_feature_lag_days"
+    ],
+    "feature_count": 32,
+    "champion_model": "HistGradientBoostingRegressor",
+    "saved_at": "2026-11-16 22:03:33"
+  }
+}
